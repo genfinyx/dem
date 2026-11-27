@@ -1,0 +1,115 @@
+PASS: JSON import: 6 records
+PASS: Repeat import has no duplicates
+PASS: Leading zero ID and empty INN preserved
+PASS: Cost with time norms = 14374.28
+PASS: Standalone task 3 query = view
+PASS: Missing price is not silently treated as zero
+PASS: Foreign key enforced
+PASS: Negative quantity rejected
+PASS: Admin positive login
+PASS: Hash differs from password
+PASS: Empty fields rejected
+PASS: Empty fields do not increment failures
+PASS: Wrong password message
+PASS: Success resets failures
+PASS: Wrong puzzle rejected
+PASS: Third mixed failure blocks account
+PASS: Block persists across service instances
+PASS: Admin unblocks and clears counter
+PASS: Normal user cannot administer
+PASS: Duplicate login rejected
+PASS: Admin self-block forbidden
+PASS: Edited credentials work
+PASS: Old login does not work
+PASS: SQL injection login rejected
+PASS: Search no-results
+PASS: User cannot read users table
+PASS: User cannot delete another user
+PASS: Unknown table name rejected
+PASS: Generic user editor prohibited
+PASS: Self deletion prohibited
+PASS: Role 2: insert partner_types
+PASS: Role 2: update partner_types
+PASS: Role 2: insert units
+PASS: Role 2: update units
+PASS: Role 2: insert departments
+PASS: Role 2: update departments
+PASS: Role 2: insert roles
+PASS: Role 2: update roles
+PASS: Role 2: insert partners
+PASS: Role 2: update partners
+PASS: Role 2: insert items
+PASS: Role 2: update items
+PASS: Role 2: insert specifications
+PASS: Role 2: update specifications
+PASS: Role 2: insert specification_lines
+PASS: Role 2: update specification_lines
+PASS: Role 2: insert customer_orders
+PASS: Role 2: update customer_orders
+PASS: Role 2: insert order_lines
+PASS: Role 2: update order_lines
+PASS: Role 2: insert production_orders
+PASS: Role 2: update production_orders
+PASS: Role 2: insert production_lines
+PASS: Role 2: update production_lines
+PASS: Role 2: insert item_codes
+PASS: Role 2: update item_codes
+PASS: Role 2: delete item_codes
+PASS: Role 2: delete production_lines
+PASS: Role 2: delete production_orders
+PASS: Role 2: delete order_lines
+PASS: Role 2: delete customer_orders
+PASS: Role 2: delete specification_lines
+PASS: Role 2: delete specifications
+PASS: Role 2: delete items
+PASS: Role 2: delete partners
+PASS: Role 2: delete roles
+PASS: Role 2: delete departments
+PASS: Role 2: delete units
+PASS: Role 2: delete partner_types
+PASS: Role 1: insert partner_types
+PASS: Role 1: update partner_types
+PASS: Role 1: insert units
+PASS: Role 1: update units
+PASS: Role 1: insert departments
+PASS: Role 1: update departments
+PASS: Role 1: insert roles
+PASS: Role 1: update roles
+PASS: Role 1: insert partners
+PASS: Role 1: update partners
+PASS: Role 1: insert items
+PASS: Role 1: update items
+PASS: Role 1: insert specifications
+PASS: Role 1: update specifications
+PASS: Role 1: insert specification_lines
+PASS: Role 1: update specification_lines
+PASS: Role 1: insert customer_orders
+PASS: Role 1: update customer_orders
+PASS: Role 1: insert order_lines
+PASS: Role 1: update order_lines
+PASS: Role 1: insert production_orders
+PASS: Role 1: update production_orders
+PASS: Role 1: insert production_lines
+PASS: Role 1: update production_lines
+PASS: Role 1: insert item_codes
+PASS: Role 1: update item_codes
+PASS: Role 1: delete item_codes
+PASS: Role 1: delete production_lines
+PASS: Role 1: delete production_orders
+PASS: Role 1: delete order_lines
+PASS: Role 1: delete customer_orders
+PASS: Role 1: delete specification_lines
+PASS: Role 1: delete specifications
+PASS: Role 1: delete items
+PASS: Role 1: delete partners
+PASS: Role 1: delete roles
+PASS: Role 1: delete departments
+PASS: Role 1: delete units
+PASS: Role 1: delete partner_types
+PASS: Referenced record deletion explained
+PASS: Admin deletes another user
+PASS: Blocked session cannot edit tables
+PASS: Standalone Database.sql imports all customers
+PASS: Standalone Database.sql admin login
+PASS: Standalone Database.sql user login
+RESULT: 114 passed; database=exam_test_20261127104357

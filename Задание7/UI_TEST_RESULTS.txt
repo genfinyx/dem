@@ -1,0 +1,17 @@
+АДМИНИСТРАТОР
+REJECTED: Вы ввели неверный логин или пароль. Пожалуйста проверьте ещё раз введенные данные
+PASS: negative login through WinForms button completed
+Вы успешно авторизовались
+PASS: main title = Информационная система: Версия 2.0
+PASS: all accessible tables and editors opened
+PASS: role navigation checked
+PASS: positive login through WinForms button completed without exception
+
+ПОЛЬЗОВАТЕЛЬ
+REJECTED: Вы ввели неверный логин или пароль. Пожалуйста проверьте ещё раз введенные данные
+PASS: negative login through WinForms button completed
+Вы успешно авторизовались
+PASS: main title = Информационная система: Версия 2.0
+PASS: all accessible tables and editors opened
+PASS: role navigation checked
+PASS: positive login through WinForms button completed without exception
